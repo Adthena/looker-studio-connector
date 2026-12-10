@@ -328,7 +328,7 @@ function addConfigOptions(config, filterOptions, virtualEndpoint) {
           .newSelectSingle()
           .setId('timePeriod')
           .setName('Time Period')
-          .setHelpText('Leave on Auto to let the date range decide the data granularity, or choose a time period to enforce it regardless of the chosen date range.')
+          .setHelpText('Auto, or no selection, lets the date range decide the data granularity. Choose Daily, Weekly or Monthly to enforce it regardless of the chosen date range.')
           .addOption(config.newOptionBuilder().setLabel('Auto (based on date range)').setValue(TIME_PERIOD_AUTO))
           .addOption(config.newOptionBuilder().setLabel('Daily').setValue('daily'))
           .addOption(config.newOptionBuilder().setLabel('Weekly').setValue('weekly'))
