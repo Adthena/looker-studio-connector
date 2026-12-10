@@ -291,7 +291,8 @@ const TREND_MAX_DOMAINS = 'maxDomains';
 // advanced
 const PRIMARY_DIMENSION = 'primaryDimension'; // for trends
 const FILTERING_OPTIONS = 'filteringOptions'; // relative (default), absolute
-const TIME_PERIOD = 'timePeriod'; // daily, weekly, monthly
+const TIME_PERIOD = 'timePeriod'; // auto, daily, weekly, monthly
+const TIME_PERIOD_AUTO = 'auto'; // no time_period is sent, so the API picks the granularity from the date range
 const ORDER_BY = 'orderBy'; // for search term detail
 const ORDER_DIRECTION = 'orderDirection'; // asc, desc
 const TERM_TYPE = 'termType'; // wmv, premium - for AIO search terms
